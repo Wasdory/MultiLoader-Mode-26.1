@@ -25,7 +25,7 @@ public class CommonClass {
         // the platform specific approach.
         if (Services.PLATFORM.isModLoaded("tutorialmod_26_1")) {
 
-            Constants.LOG.info("Hello to tutorialmod_26_1");
+            Constants.LOG.info("Hello to tutorialmod_26_1 !");
         }
     }
 }
